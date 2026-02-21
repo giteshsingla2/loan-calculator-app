@@ -1,0 +1,15 @@
+{
+  "onboarding": {
+    "title1": "Welcome to FinCal",
+    "description1": "Your all-in-one financial calculator.",
+    "title2": "Calculate with Ease",
+    "description2": "Effortlessly calculate loans, investments, and more.",
+    "title3": "Multi-Language & Currency",
+    "description3": "Switch between languages and currencies on the fly.",
+    "title4": "Get Started",
+    "description4": "Let's manage your finances together."
+  },
+  "home": {
+    "greeting": "Hello, welcome back!"
+  }
+}
